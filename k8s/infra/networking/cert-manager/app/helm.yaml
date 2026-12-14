@@ -35,4 +35,4 @@ spec:
       enabled: true
     extraArgs:
       - --dns01-recursive-nameservers-only
-      - --dns01-recursive-nameservers=https://cloudflare-dns.com/dns-query,https://dns.adguard-dns.com/dns-query
+      - --dns01-recursive-nameservers=https://1.1.1.1/dns-query
